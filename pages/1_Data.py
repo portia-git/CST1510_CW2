@@ -40,3 +40,4 @@ number = st.slider("Number of columns", 1, len(df))
 df2 = df[:number]
 st.dataframe(df2, hide_index=True)
 conn.close()
+

@@ -1,0 +1,7 @@
+requests
+pandas
+bcrypt
+streamlit
+google-genai
+pytest
+# upload to github
