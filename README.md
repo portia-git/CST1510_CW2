@@ -2,7 +2,7 @@
 
 <This app asks a user to log in or register to gain access to its content. This is for new or already existing users>
 
-**Data:** <It comes from an API turned into a table, "https://api.github.com/orgs/python/repos">
+**Data:** <It comes from an API turned into a table, "https://cst1510cw2-zfirc9pixcnacb6rtapub9.streamlit.app/">
 
 ## Run it
 
